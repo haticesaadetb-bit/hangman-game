@@ -1,0 +1,5 @@
+# Adam Asmaca - Bağımlılıklar
+# Bu proje yalnızca Python standart kütüphanesi kullanır.
+# Ek paket gerektirmez.
+#
+# Python >= 3.10 önerilir (match-case ve modern type hint desteği için)

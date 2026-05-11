@@ -1,0 +1,20 @@
+{
+  "total_games": 1,
+  "total_wins": 0,
+  "total_losses": 1,
+  "total_score": 0,
+  "best_score": 0,
+  "best_player": "",
+  "history": [
+    {
+      "player_name": "5",
+      "difficulty": "easy",
+      "word": "GÜNEŞ",
+      "won": false,
+      "score": 0,
+      "wrong_count": 8,
+      "hints_used": 0,
+      "duration_secs": 41.62
+    }
+  ]
+}
